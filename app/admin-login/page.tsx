@@ -1,5 +1,12 @@
+import type { Metadata } from "next";
 
 import { loginAdmin } from "./actions";
+
+export const metadata: Metadata = {
+  title: "Administrator Login | Sacrament Meeting Planner",
+  description: "Secure administrator sign-in for managing sacrament meetings.",
+  robots: { index: false, follow: false },
+};
 
 interface LoginPageProps {
   searchParams: Promise<{ error?: string }>;
@@ -12,11 +19,11 @@ export default async function AdminLoginPage({
 
   return (
     <main className="mx-auto max-w-lg px-6 py-16">
-      <h1 className="text-3xl font-bold text-slate-900">
+      <h1 className="text-3xl font-bold text-white">
         Administrator Login
       </h1>
 
-      <p className="mt-3 text-slate-600">
+      <p className="mt-3 text-slate-300">
         Sign in to manage sacrament meetings.
       </p>
 
@@ -24,7 +31,7 @@ export default async function AdminLoginPage({
         <div>
           <label
             htmlFor="password"
-            className="mb-2 block font-medium text-slate-900"
+            className="mb-2 block font-medium text-white"
           >
             Administrator Password
           </label>

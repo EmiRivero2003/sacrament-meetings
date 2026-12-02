@@ -103,3 +103,8 @@ export async function requireAdmin(): Promise<void> {
     redirect("/admin-login");
   }
 }
+
+export async function endAdminSession(): Promise<void> {
+  const cookieStore = await cookies();
+  cookieStore.delete(COOKIE_NAME);
+}

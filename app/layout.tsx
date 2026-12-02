@@ -9,8 +9,17 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://sacrament-meetings-opal-eta.vercel.app"
+  ),
   title: "Sacrament Meeting Planner",
   description: "Plan and review sacrament meeting programs.",
+  openGraph: {
+    type: "website",
+    title: "Sacrament Meeting Planner",
+    description: "Plan and review sacrament meeting programs.",
+    images: ["/opengraph-image.png"],
+  },
 };
 
 export default function RootLayout({
