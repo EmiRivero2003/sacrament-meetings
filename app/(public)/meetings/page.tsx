@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 
 import Link from "next/link";
 import MeetingCard from "@/components/meetingCard";
@@ -7,6 +8,11 @@ import {
 } from "@/lib/meetings-db";
 
 export const dynamic = "force-dynamic";
+
+export const metadata: Metadata = {
+  title: "Sacrament Meetings | Sacrament Meeting Planner",
+  description: "Browse and search current and previous sacrament meeting programs.",
+};
 
 interface MeetingsPageProps {
   searchParams: Promise<{

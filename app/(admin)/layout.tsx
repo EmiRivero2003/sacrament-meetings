@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { requireAdmin } from "@/lib/admin-auth";
+import { logoutAdmin } from "@/app/admin-login/logout";
 
 export default async function AdminLayout({
   children,

@@ -1,5 +1,12 @@
+import type { Metadata } from "next";
 
 import { loginAdmin } from "./actions";
+
+export const metadata: Metadata = {
+  title: "Administrator Login | Sacrament Meeting Planner",
+  description: "Secure administrator sign-in for managing sacrament meetings.",
+  robots: { index: false, follow: false },
+};
 
 interface LoginPageProps {
   searchParams: Promise<{ error?: string }>;
